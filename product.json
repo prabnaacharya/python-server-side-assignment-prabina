@@ -1,0 +1,16 @@
+[{
+    "name": "Laptop",
+    "price": 50000,
+    "quantity": 5
+},
+{
+    "name": "Monitor",
+    "price": 8000,
+    "quantity": 6
+},
+{
+    "name": "Graphics card",
+    "price": 8000,
+    "quantity":16
+
+}]
